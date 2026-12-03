@@ -50,3 +50,21 @@
 .plan-recalls li{margin:5px 0}
 .plan-recall-check{line-height:1.5}
 .plan-recalls li.is-done .plan-recall-check span{text-decoration:line-through;color:var(--muted)}
+
+
+/* 編成提案エリアを必要に応じて折りたためる */
+.planner-collapsible{padding:0;overflow:hidden}
+.planner-summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 22px;cursor:pointer}
+.planner-summary::-webkit-details-marker{display:none}
+.planner-summary>span:first-child{display:flex;flex-direction:column;gap:2px}
+.planner-summary .eyebrow{margin:0}
+.planner-summary strong{font-size:20px;letter-spacing:-.025em}
+.planner-summary-right{display:flex;align-items:center;gap:14px}
+.planner-toggle-hint{font-size:11px;color:var(--accent);white-space:nowrap}
+.planner-toggle-hint::after{content:" ▾"}
+.planner-collapsible:not([open]) .planner-summary{padding-bottom:20px}
+.planner-collapsible:not([open]) .planner-toggle-hint::after{content:" ▸"}
+.planner-content{padding:0 22px 22px}
+.planner-collapsible[open] .planner-summary{border-bottom:1px solid #f0f0ec}
+.planner-collapsible .planner-intro{margin-top:16px}
+@media(max-width:720px){.planner-summary{align-items:flex-start;padding:16px 15px}.planner-summary strong{font-size:18px}.planner-summary-right{align-items:flex-end;flex-direction:column;gap:2px}.planner-summary-right .hint{font-size:9px;text-align:right}.planner-toggle-hint{font-size:10px}.planner-content{padding:0 15px 15px}}
