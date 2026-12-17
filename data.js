@@ -2360,5 +2360,30 @@ window.KAISOU_DATA = [
     "battlefield": "3-2",
     "prerequisiteIds": [],
     "prerequisiteMode": "AND"
+  },
+  {
+    "id": 203,
+    "name": "神烏に導かれ",
+    "swords": [
+      "小烏丸",
+      "厳島の友成"
+    ],
+    "battlefield": "なし",
+    "prerequisiteIds": [],
+    "prerequisiteMode": "AND"
+  },
+  {
+    "id": 204,
+    "name": "陽だまりに鳥たち",
+    "swords": [
+      "鶯丸",
+      "厳島の友成"
+    ],
+    "battlefield": "なし",
+    "prerequisiteIds": [],
+    "prerequisiteMode": "AND",
+    "ownershipRequired": [
+      "大包平"
+    ]
   }
 ];
